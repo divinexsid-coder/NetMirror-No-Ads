@@ -1,0 +1,2 @@
+# only needed for sign_apk.py / verify_apk.py (no JDK required)
+cryptography>=41

@@ -1,0 +1,24 @@
+{
+  "name": "netmirror-noads",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ad-gate-free NetMirror shell (same WebView, public mirror, no check.php bootstrap)",
+  "scripts": {
+    "bundle": "bash scripts/build-bundle.sh",
+    "apk": "python3 sign_apk.py --tree ..",
+    "verify": "python3 verify_apk.py build/netmirror-noads.apk",
+    "build": "bash scripts/build-all.sh"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "1.24.0",
+    "react": "18.3.1",
+    "react-native": "0.75.4",
+    "react-native-webview": "13.12.5"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.2",
+    "@react-native/babel-preset": "0.75.4",
+    "@react-native/metro-config": "0.75.4",
+    "hermes-compiler": "0.17.0"
+  }
+}
