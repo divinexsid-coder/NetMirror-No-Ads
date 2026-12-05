@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A point cloud portrait of a botanist, built from 66,000 dots. Move the light.">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="theme-color" content="#0f110d">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <style>
+    /* Add CSS styles here */
+  </style>
+</head>
+<body>
+  <main class="page" data-phase="loading">
+    <div aria-hidden="true" id="stage"></div>
+    <div role="progressbar" aria-label="Loading the dots" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+      <svg viewBox="-110 -110 220 220">
+        <!-- SVG ring goes here -->
+      </svg>
+      <span id="counter">000</span>
+      <span class="label">66,000 dots</span>
+    </div>
+    <a href="./" id="logo">Noa.</a>
+    <h1>Noa Ellsworth</h1>
+    <p class="tagline">Grows quiet things with AI</p>
+    <p class="hint">Move the light</p>
+    <a href="#" id="pill">How this page was made →</a>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/loaders/GLTFLoader.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/math/MeshSurfaceSampler.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
